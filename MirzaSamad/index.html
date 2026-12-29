@@ -1,940 +1,223 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-  <title>Portfolio</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
-
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Satisfy" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
-  <script src="https://raw.githubusercontent.com/garethflowers/github-readme-stats/master/dist/widget.js"></script>
-  <script src="https://api.github.com/users/Mirza-Samad-Ahmed-Baig/repos"></script>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mirza Samad Ahmed Baig, AI Engineer</title>
+<meta name="description" content="AI engineer building voice agents, multi-agent systems and retrieval that businesses use every day. Paste a job ad and see an honest match.">
+<meta property="og:title" content="Hello. You're through to Mirza.">
+<meta property="og:description" content="AI engineer. Paste a job ad and see an honest match in seconds.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mirza-samad.vercel.app">
+<meta property="og:image" content="https://mirza-samad.vercel.app/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://mirza-samad.vercel.app/">
+<meta name="theme-color" content="#ffc53d">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23ffc53d'/><path d='M4 16h4l3-8 5 17 5-13 2 4h5' fill='none' stroke='%2316181d' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+  <script type="module" crossorigin src="/MirzaSamad/site/index-BNGRfdZ5.js"></script>
+  <link rel="stylesheet" crossorigin href="/MirzaSamad/site/index-Bg_xowWn.css">
 </head>
+<body data-tone="sun">
+<a class="skip" href="#facts">Skip to the facts</a>
+<canvas id="line" aria-hidden="true"></canvas>
 
-<body>
+<header class="bar">
+  <a class="name" href="#top">Mirza Samad Ahmed Baig</a>
+  <nav aria-label="Main">
+    <a href="#ask-me">Call</a>
+    <a href="#projects">Projects</a>
+    <a href="#facts"><span class="wide-only">Just the </span>facts</a>
+    <a class="solid" href="mailto:mirza.samad.ai@gmail.com">Email</a>
+  </nav>
+</header>
 
-  <!-- ======= Header ======= -->
-  <header id="header" class="fixed-top d-flex justify-content-center align-items-center header-transparent">
-
-    <nav id="navbar" class="navbar">
-      <ul>
-        <li><a class="nav-link scrollto active" href="#hero">Home</a></li>
-        <li><a class="nav-link scrollto" href="#about">About</a></li>
-        <li><a class="nav-link scrollto" href="#resume">Resume</a></li>
-        <li><a class="nav-link scrollto" href="#services">Hobbies</a></li>
-        <li><a class="nav-link scrollto " href="#portfolio">License & Certificates</a></li>
-        <li><a class="nav-link scrollto " href="#github-profile">Repositories</a></li>
-        <li><a class="nav-link scrollto " href="#workbench">Work bench</a></li>
-        
-        <li><a class="nav-link scrollto" href="#contact">Contact</a></li>
-      </ul>
-      <i class="bi bi-list mobile-nav-toggle"></i>
-    </nav><!-- .navbar -->
-
-  </header><!-- End Header -->
-
-  <!-- ======= Hero Section ======= -->
-  <section id="hero">
-    <div class="hero-container">
-      <h1>Mirza Samad Ahmed Baig</h1>
-      <h2>Artificial Intelligence Engineer<br></h2>
-      <a href="#about" class="btn-scroll scrollto" title="Scroll Down"><i class="bx bx-chevron-down"></i></a>
+<main>
+<section class="hero" id="top" data-shape="voice" data-tone="sun">
+  <h1><span>Hello. You’re</span> <span>through to Mirza.</span></h1>
+  <button type="button" class="big-call" data-call>Skip the screening call. Have it now.</button>
+  <div class="stage wide"></div>
+  <div class="ask">
+    <div><p class="intro">I’m an AI engineer. I build agents that answer phones, search thousands of documents and help ship software.</p></div>
+    <form id="ask">
+      <label for="need">What are you hiring for?</label>
+      <div class="field">
+        <textarea id="need" rows="1" placeholder="Paste a job ad, link or question"></textarea>
+        <button type="submit">Check the match</button>
+      </div>
+      <p class="note" id="need-note">Pasted text stays in your browser. For a link, this site opens the page to read the ad, and stores nothing.</p>
+    </form>
+    <div class="lines" role="group" aria-label="Go straight to a topic">
+      <a href="#voice">Voice agents</a><a href="#agents">Multi-agent systems</a><a href="#retrieval">Search and RAG</a><a href="#factory">AI for developers</a><a href="#research">Research</a>
     </div>
-  </section><!-- End Hero -->
-
-  <main id="main">
-
-    <!-- ======= About Me Section ======= -->
-    <section id="about" class="about">
-      <div class="container">
-
-        <div class="section-title">
-          <span>About Me</span>
-          <h2>About Me</h2>
-          <p>"An AI Engineer having passion <br> for Research, Generative AI, Deep Learning, Machine Learning & IOT"<br><br></p>
-        </div>
-
-        <div class="row">
-          <div class="image col-lg-4 d-flex align-items-stretch justify-content-center justify-content-lg-start"></div>
-          <div class="col-lg-8 d-flex flex-column align-items-stretch">
-            <div class="content ps-lg-4 d-flex flex-column justify-content-center">
-              <div class="row">
-                <div class="col-lg-6">
-                  <ul>
-                    <li><i class="bi bi-chevron-right"></i> <strong>Name:</strong> <span>Mirza Samad Ahmed Baig</span></li>
-          
-                    <!--<li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+92 (0347) 8629257</span></li>-->
-                    <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Karachi, Pakistan</span></li>
-                  </ul>
-                </div>
-                <div class="col-lg-6">
-                  <ul>
-
-                    <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>Bachelors</span></li>
-                    <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>MirzaSamadContact@gmail.com</span></li>
-                   
-                  </ul>
-                </div>
-              </div>
-              <div class="row mt-n4">
-                <div class="col-md-6 mt-5 d-md-flex align-items-md-stretch">
-                  <div class="count-box">
-                    <i class="bi bi-emoji-smile" style="color: #20b38e;"></i>
-                    <span data-purecounter-start="0" data-purecounter-end="12" data-purecounter-duration="1" class="purecounter"></span>
-                    <p><strong>Happy Clients</strong> .</p>
-                  </div>
-                </div>
-
-                <div class="col-md-6 mt-5 d-md-flex align-items-md-stretch">
-                  <div class="count-box">
-                    <i class="bi bi-journal-richtext" style="color: #8a1ac2;"></i>
-                    <span data-purecounter-start="0" data-purecounter-end="34" data-purecounter-duration="1" class="purecounter"></span>
-                    <p><strong>Projects</strong> .</p>
-                  </div>
-                </div>
-
-                <div class="col-md-6 mt-5 d-md-flex align-items-md-stretch">
-                  <div class="count-box">
-                    <i class="bi bi-clock" style="color: #2cbdee;"></i>
-                    <span data-purecounter-start="0" data-purecounter-end="3" data-purecounter-duration="1" class="purecounter"></span>
-                    <p><strong>Years of experience</strong>.</p>
-                  </div>
-                </div>
-
-                <div class="col-md-6 mt-5 d-md-flex align-items-md-stretch">
-                  <div class="count-box">
-                    <i class="bi bi-award" style="color: #ffb459;"></i>
-                    <span data-purecounter-start="0" data-purecounter-end="115" data-purecounter-duration="1" class="purecounter"></span>
-                    <p><strong>Licenses & Certificates</strong>.</p>
-                  </div>
-                </div>
-              </div>
-            </div><!-- End .content-->
-
-            <div class="skills-content ps-lg-4">
-              <p>TOP SKILLS</p>
-
-              <div class="progress">
-                <span class="skill">Generative AI <i class="val">93%</i></span>
-                <div class="progress-bar-wrap">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="93" aria-valuemin="0" aria-valuemax="100"></div>
-                </div>
-              </div>
-
-              <div class="progress">
-                <span class="skill">Machine Learning <i class="val">87%</i></span>
-                <div class="progress-bar-wrap">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="87" aria-valuemin="0" aria-valuemax="100"></div>
-                </div>
-              </div>
-
-              <div class="progress">
-                <span class="skill">Deep Learning <i class="val">85%</i></span>
-                <div class="progress-bar-wrap">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                </div>
-              </div>
-
-              <div class="progress">
-                <span class="skill">Project Management <i class="val">80%</i></span>
-                <div class="progress-bar-wrap">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                </div>
-              </div>
-
-              <div class="progress">
-                <span class="skill">Internet Of Things<i class="val">75%</i></span>
-                <div class="progress-bar-wrap">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-      </div>
-    </section><!-- End About Me Section -->
-
-    <!-- ======= My Resume Section ======= -->
-    <section id="resume" class="resume">
-      <div class="container">
-
-        <div class="section-title">
-          <span>My Resume</span>
-          <h2>My Resume</h2>
-          <p>AI Engineer</p>
-        </div>
-
-        <div class="row">
-          <div class="col-lg-6">
-            <h3 class="resume-title">Summary</h3>
-            <div class="resume-item pb-0">
-              <h4>Mirza Samad Ahmed Baig</h4>
-              <p><em>Results-driven AI Engineer with 3+ years of experience in developing innovative solutions. Specializing in creating applications using Deeplearning, Machine learning and LLMS. My expertise covers the entire generative ai and machine learning pipeline, from conceptualization to delivering impactful solutions within deadlines.</em></p>
-              <p>
-              <ul>
-                <li>Karachi, Pakistan</li>
-                <!--<li>+92 (0347) 8629257</li>-->
-                <li>MirzaSamadContact@gmail.com</li>
-              </ul>
-              </p>
-            </div>
-
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>Bachelors in Artificial intelligence</h4>
-              <h5>2020 - 2024</h5>
-              <p><em>Hamdard University Main Campus, Karachi</em></p>
-              <p>I was offered a full-time position as an Artificial Intelligence Engineer during my second semester due to my problem-solving skills, high IQ, and expertise in AI. Since then, I've been working 8 hours a day while pursuing my education, which I completed in July 2024. My routine involved being at university from 8 am to 4 pm and working from 5 pm to 3 am, leaving me with only a few hours of sleep. However, it was all worth it as I gained extensive knowledge in both research and engineering.</p>
-            </div>
-            <div class="resume-item">
-              <h4>High School</h4>
-              <h5>2018 - 2020</h5>
-              <p><em>Dehli College, Karachi</em></p>
-              <p>I completed my high school at Dehli College Karachi, where I was actively involved in research and learning about Artificial Intelligence. My professors were amazed by my passion for the field at such an early stage.</p>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <h3 class="resume-title">Professional Experience</h3>
-            <div class="resume-item">
-              <h4>AI/ML Engineer</h4>
-              <h5>2023-Present</h5>
-              <p><em>Danat Fz LLC (Owned by Argaam)</em></p>
-              <p>
-              <ul>
-                <li>Tools used: Huggingface, Langchain, Llamaindex, Pinecone, Faiss, Redis, Qdrant, Upstage, Tavily, Weaviate, Unstructured, Neo4j, Chroma, Weight and Biases, Whylabs, Langfuse, Dspy, Unsloth AI.</li>
-                </li>
-              </ul>
-              </p>
-            </div>
-            <div class="resume-item">
-              <h4>Machine Learning Engineer </h4>
-              <h5>2021-2023</h5>
-              <p><em>Intellectsols, Karachi</em></p>
-              <p>
-              <ul>
-                <li>Tools & Techniques used: Tensorflow, Pytorch, scikit-learn, Huggingface, OCR, Yolo, LabelImg, Roboflow, CVAT, Metaheuristic methods, XGBoost, Auto-sklearn.</li>
-                </li>
-              </ul>
-              </p>
-            </div>
-            <!--
-            <div class="resume-item">
-              <h4>Graphic design specialist</h4>
-              <h5>2017 - 2018</h5>
-              <p><em>Stepping Stone Advertising, New York, NY</em></p>
-              <p>
-              <ul>
-                <li>Developed numerous marketing programs (logos, brochures,infographics, presentations, and advertisements).</li>
-                <li>Managed up to 5 projects or tasks at a given time while under pressure</li>
-                <li>Recommended and consulted with clients on the most appropriate graphic design</li>
-                <li>Created 4+ design presentations and proposals a month for clients and account managers</li>
-              </ul>
-              </p>
-            </div>
-          </div>
-        </div>
-      -->
-      </div>
-    </section><!-- End My Resume Section -->
-
-    <!-- ======= My Services Section ======= -->
-    <section id="services" class="services">
-      <div class="container">
-
-        <div class="section-title">
-          <span>My Hobbies</span>
-          <h2>My Hobbies</h2>
-          <p>Some of my hobbies </p>
-        </div>
-
-        <div class="row justify-content-center">
-          <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-5 mb-lg-0">
-            <div class="icon-box">
-              <div class="icon"><i class="bx bxl-dribbble"></i></div>
-              <h4 class="title"><a href="">Gaming</a></h4>
-              <p class="description">Love gaming and solving puzzles in video games.</p>
-            </div>
-          </div>
-        
-          <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-5 mb-lg-0">
-            <div class="icon-box">
-              <div class="icon"><i class="bx bx-paint"></i></div>
-              <h4 class="title"><a href="">Doing research</a></h4>
-              <p class="description">Doing research is really exciting to me, especially on latest things.</p>
-            </div>
-          </div>
-        
-          <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-5 mb-lg-0">
-            <div class="icon-box">
-              <div class="icon"><i class="bx bx-swim"></i></div>
-              <h4 class="title"><a href="">Reading</a></h4>
-              <p class="description">Love reading books related to latest technologies as it provides insight into the ever-evolving world of innovation and fosters continuous learning.</p>
-            </div>
-          </div>
-        </div>
-        
-
-      </div>
-    </section><!-- End My Services Section -->
-
-
-
-
-
-    <!-- COMMENTING REVIEWS SECTION - TESTIMOIALS SECTION -->
-
-
-    <!-- ======= Testimonials Section ======= -->
-
-    <!--
-    <section id="testimonials" class="testimonials">
-      <div class="container position-relative">
-
-        <div class="testimonials-slider swiper" data-aos="fade-up" data-aos-delay="100">
-          <div class="swiper-wrapper">
-
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
-                <h3>Saul Goodman</h3>
-                <h4>Ceo &amp; Founder</h4>
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-              </div>
-            </div>
-          -->
-            <!-- End testimonial item -->
-
-            <!--
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
-                <h3>Sara Wilsson</h3>
-                <h4>Designer</h4>
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-              </div>
-            </div>
-          -->
-            <!-- End testimonial item -->
-
-            <!--
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
-                <h3>Jena Karlis</h3>
-                <h4>Store Owner</h4>
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-              </div>
-            </div>
-          -->
-            <!-- End testimonial item -->
-
-              <!--
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
-                <h3>Matt Brandon</h3>
-                <h4>Freelancer</h4>
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-              </div>
-            </div>
-            
-          -->
-            <!-- End testimonial item -->
-
-
-            <!--
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
-                <h3>John Larson</h3>
-                <h4>Entrepreneur</h4>
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam enim culpa labore duis sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-              </div>
-            </div>
-            
-          -->
-            <!-- End testimonial item -->
-
-            <!--
-          </div>
-          <div class="swiper-pagination"></div>
-        </div>
-
-      </div>
-    </section>
-    
-  -->
-    <!-- End Testimonials Section -->
-
-
-  
-
-    <!-- ======= My Portfolio Section ======= -->
-    <section id="portfolio" class="portfolio">
-      <div class="container">
-
-        <div class="section-title">
-          <span>License & Certificates</span>
-          <h2>License & Certificates</h2>
-          <p>Only Mains<br>I have fortified my expertise with relevant licenses and certificates</p>
-        </div>
-
-        <ul id="portfolio-flters" class="d-flex justify-content-center">
-          <li data-filter="*" class="filter-active">All</li>
-          <li data-filter=".filter-app">Deep Learning</li>
-          <li data-filter=".filter-card">Machine Learning</li>
-          <li data-filter=".filter-web">Project Management</li>
-          
-        </ul>
-
-        <div class="row portfolio-container">
-            <!-- DL -->
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-img"><img src="assets/img/portfolio/DL/1.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>DL 1</h4>
-              <p>DL</p>
-              <a href="assets/img/portfolio/DL/1.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox preview-link" title="View"><i class="bx bx-plus"></i></a>
-           
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-img"><img src="assets/img/portfolio/DL/2.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>DL 2</h4>
-              <p>DL</p>
-              <a href="assets/img/portfolio/DL/2.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox preview-link" title="View"><i class="bx bx-plus"></i></a>
-           
-            </div>
-
-
-
-          
-          </div>
-          <!-- DL  END-->
-
-          <!-- PM -->
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-img"><img src="assets/img/portfolio/PM/1.png" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>PM 1</h4>
-              <p>PM</p>
-              <a href="assets/img/portfolio/PM/1.png" data-gallery="portfolioGallery" class="portfolio-lightbox preview-link" title="View"><i class="bx bx-plus"></i></a>
-              
-            </div>
-          </div>
-          
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-img"><img src="assets/img/portfolio/PM/2.png" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>PM 2</h4>
-              <p>PM</p>
-              <a href="assets/img/portfolio/PM/2.png" data-gallery="portfolioGallery" class="portfolio-lightbox preview-link" title="View"><i class="bx bx-plus"></i></a>
-              
-            </div>
-          </div>
-          
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-img"><img src="assets/img/portfolio/PM/3.png" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>PM 3</h4>
-              <p>PM</p>
-              <a href="assets/img/portfolio/PM/3.png" data-gallery="portfolioGallery" class="portfolio-lightbox preview-link" title="View"><i class="bx bx-plus"></i></a>
-              
-            </div>
-          </div>
-            <!--PM END-->
-          
-            <!-- ML  -->
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-img"><img src="assets/img/portfolio/ML/1.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>ML-1</h4>
-              <p>ML</p>
-              <a href="assets/img/portfolio/ML/1.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox preview-link" title="View"><i class="bx bx-plus"></i></a>
-              
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-img"><img src="assets/img/portfolio/ML/2.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>ML-2</h4>
-              <p>ML</p>
-              <a href="assets/img/portfolio/ML/2.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox preview-link" title="View"><i class="bx bx-plus"></i></a>
-              
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-img"><img src="assets/img/portfolio/ML/3.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>ML-3</h4>
-              <p>ML</p>
-              <a href="assets/img/portfolio/ML/3.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox preview-link" title="View"><i class="bx bx-plus"></i></a>
-              
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-img"><img src="assets/img/portfolio/ML/4.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>ML-4</h4>
-              <p>ML</p>
-              <a href="assets/img/portfolio/ML/4.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox preview-link" title="View"><i class="bx bx-plus"></i></a>
-              
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-img"><img src="assets/img/portfolio/ML/5.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>ML-5</h4>
-              <p>ML</p>
-              <a href="assets/img/portfolio/ML/5.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox preview-link" title="View"><i class="bx bx-plus"></i></a>
-              
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-img"><img src="assets/img/portfolio/ML/6.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>ML-6</h4>
-              <p>ML</p>
-              <a href="assets/img/portfolio/ML/6.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox preview-link" title="View"><i class="bx bx-plus"></i></a>
-              
-            </div>
-          </div>
-           <!-- ML END  -->
-
-         <!--
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-img"><img src="assets/img/portfolio/portfolio-9.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Web 3</h4>
-              <p>Web</p>
-              <a href="assets/img/portfolio/portfolio-9.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox preview-link" title="Web 3"><i class="bx bx-plus"></i></a>
-              <a href="portfolio-details.html" class="details-link" title="More Details"><i class="bx bx-link"></i></a>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-img"><img src="assets/img/portfolio/portfolio-5.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Web 2</h4>
-              <p>Web</p>
-              <a href="assets/img/portfolio/portfolio-5.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox preview-link" title="Web 2"><i class="bx bx-plus"></i></a>
-              <a href="portfolio-details.html" class="details-link" title="More Details"><i class="bx bx-link"></i></a>
-            </div>
-          </div>
-
-        -->
-           <!--
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-img"><img src="assets/img/portfolio/portfolio-6.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>App 3</h4>
-              <p>App</p>
-              <a href="assets/img/portfolio/portfolio-6.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox preview-link" title="App 3"><i class="bx bx-plus"></i></a>
-              <a href="portfolio-details.html" class="details-link" title="More Details"><i class="bx bx-link"></i></a>
-            </div>
-          </div>
-
-        -->
-           <!--
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-img"><img src="assets/img/portfolio/portfolio-7.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Card 1</h4>
-              <p>Card</p>
-              <a href="assets/img/portfolio/portfolio-7.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox preview-link" title="Card 1"><i class="bx bx-plus"></i></a>
-              <a href="portfolio-details.html" class="details-link" title="More Details"><i class="bx bx-link"></i></a>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-img"><img src="assets/img/portfolio/portfolio-8.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Card 3</h4>
-              <p>Card</p>
-              <a href="assets/img/portfolio/portfolio-8.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox preview-link" title="Card 3"><i class="bx bx-plus"></i></a>
-              <a href="portfolio-details.html" class="details-link" title="More Details"><i class="bx bx-link"></i></a>
-            </div>
-          </div>
-        -->
-          
-
-        </div>
-
-      </div>
-    </section><!-- End My Portfolio Section -->
-
-
-<!-- ======= GitHub Profile Section ======= -->
-<!-- ======= GitHub Profile Section ======= -->
-<section id="github-profile" class="github-profile">
-  <div class="container">
-
-    <div class="section-title">
-      <span>GitHub Profile</span>
-      <h2>GitHub Profile</h2>
-      <p>Explore my GitHub repositories and contributions.</p>
-      <p>Contributed to numerous top open-source projects worldwide.</p>
-    </div>
-
-    <div class="row">
-
-      <div class="col-lg-6">
-
-        <div class="row">
-
-          <div class="col-md-12">
-            <div class="info-box">
-              <i class="bi bi-github"></i>
-              <h3>GitHub Repositories</h3>
-              <ul id="github-repos-list"></ul>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-    </div>
-
   </div>
 </section>
-<!-- End GitHub Profile Section -->
 
-
-
-
-
-    <!-- WORK BENCH SECTION-->
-
-
-  
-    <!-- ======= Projects Section ======= -->
-<section id="workbench" class="workbench">
-
-    <div class="section-title">
-      <span>Workbench</span>
-      <h2>Workbench</h2>
-      <p>My Projects Workbench</p>
+<section class="match" id="match" data-shape="voice" data-tone="sun" hidden tabindex="-1" aria-live="polite">
+  <div class="stage wide short"></div>
+  <div class="match-body">
+    <h2 id="match-title"></h2>
+    <p id="match-sum"></p>
+    <div class="cols">
+      <div><h3>What I can back up</h3><dl id="yes"></dl></div>
+      <div id="no-wrap"><h3>What I would be honest about</h3><ul id="no"></ul></div>
     </div>
-  
-<section id="projects" class="projects">
-
-  <div class="container position-relative">
-
- 
-
-    <div class="testimonials-slider swiper" data-aos="fade-up" data-aos-delay="100">
-      <div class="swiper-wrapper">
-
-        <div class="swiper-slide">
-          <div class="project-item">
-            <img src="assets/img/projects/1.jpg" class="project-img" alt="">
-            <h3>Machine Learning with ChatGPT: Image Classification Model</h3>
-         
-            <p>
-              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-          </div>
-        </div>
-    
-        <!-- End testimonial item -->
-
-        
-        <div class="swiper-slide">
-          <div class="project-item">
-            <img src="assets/img/Projects/2.jpg" class="project-img" alt="">
-            <h3>Life Expectancy Prediction Using Machine Learning</h3>
-           
-            <p>
-              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-            </p>
-          </div>
-        </div>
-    
-        <!-- End testimonial item -->
-
-        
-        <div class="swiper-slide">
-          <div class="project-item">
-            <img src="assets/img/Projects/3.jpg" class="project-img" alt="">
-            <h3>Deploy Machine Learning Model into AWS Cloud Servers</h3>
-        
-            <p>
-              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-            </p>
-          </div>
-        </div>
-      
-        <!-- End testimonial item -->
-
-          
-        <div class="swiper-slide">
-          <div class="project-item">
-            <img src="assets/img/Projects/4.jpg" class="project-img" alt="">
-            <h3>Cervicl Cancer Risk Prediction Using Machine Learning</h3>
-            
-            <p>
-              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-            </p>
-          </div>
-        </div>
-        
-      
-        <!-- End testimonial item -->
-
-
-        
-        <div class="swiper-slide">
-          <div class="project-item">
-            <img src="assets/img/Projects/5.jpg" class="project-img" alt="">
-            <h3>Generate Synthetic Images with DCGANs in Keras</h3>
-           
-            <p>
-              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-            </p>
-          </div>
-        </div>
-        
-    
-        <!-- End testimonial item -->
-         <!-- End testimonial item -->
-
-
-        
-         <div class="swiper-slide">
-          <div class="project-item">
-            <img src="assets/img/Projects/6.jpg" class="project-img" alt="">
-            <h3>Classify Images of Cats and Dogs using Transfer Learning</h3>
-           
-            <p>
-              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-          </div>
-        </div>
-        
-    
-        <!-- End testimonial item -->
-             
-        <div class="swiper-slide">
-          <div class="project-item">
-            <img src="assets/img/Projects/7.jpg" class="project-img" alt="">
-            <h3>Deep Learning with PyTorch : Build an AutoEncoder</h3>
-           
-            <p>
-              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-        </div>
-      </div>
-    
-        <!-- End testimonial item -->
-             
-        <div class="swiper-slide">
-          <div class="project-item">
-            <img src="assets/img/Projects/8.jpg" class="project-img" alt="">
-            <h3>Mining Quality Prediction Using Machine & Deep Learning</h3>
-           
-            <p>
-              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-        </div>
-      </div>
-    
-        <!-- End testimonial item -->
-             
-        <div class="swiper-slide">
-          <div class="project-item">
-            <img src="assets/img/Projects/9.jpg" class="project-img" alt="">
-            <h3>Detecting COVID-19 with Chest X-Ray using Pytorch</h3>
-           
-            <p>
-              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-        </div>
-      </div>
-
-    
-        <!-- End testimonial item -->
-             
-        <div class="swiper-slide">
-          <div class="project-item">
-            <img src="assets/img/Projects/10.jpg" class="project-img" alt="">
-            <h3>Create Your First Chatbot with Rasa and Python</h3>
-           
-            <p>
-              <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-        </div>
-      </div>
-
-    
-        <!-- End testimonial item -->
-
-        
-      </div>
-      <div class="swiper-pagination"></div>
-    </div>
-
+    <p><a class="solid" id="match-mail" href="mailto:mirza.samad.ai@gmail.com">Email me about this role</a></p>
   </div>
 </section>
+
+<section class="hr" id="ask-me" data-shape="voice" data-tone="rose">
+  <h2>Ask what you’d ask on a first call.</h2>
+  <div class="stage wide short"></div>
+  <div class="hr-cols">
+    <div>
+      <p class="row"><button type="button" id="hr-start">Start the call</button><button type="button" id="hr-speak" class="line-btn" hidden>Speak</button></p>
+      <div id="hr-box" hidden>
+        <p id="hr-state" role="status"></p>
+        <p id="hr-q"></p><p id="hr-a" aria-live="polite"></p>
+        <p class="row"><button type="button" id="hr-stop" class="line-btn">Interrupt</button><a class="solid" id="hr-mail" href="mailto:mirza.samad.ai@gmail.com" hidden>Email me</a></p>
+      </div>
+      <form id="hr-form"><label for="hr-input">Or type a question</label>
+        <div class="field"><input id="hr-input" type="text" maxlength="180" autocomplete="off" placeholder="Can you relocate?"><button type="submit">Ask</button></div></form>
+      <p class="note">You’re talking to my AI voice. It only says what I’ve approved. If you speak, your browser turns your voice into text, and some browsers use their own online service for that.</p>
+    </div>
+    <div id="hr-list" role="group" aria-label="Common questions"></div>
+  </div>
 </section>
 
-<!-- End Testimonials Section -->
-
-    <!-- WORK BENCH SECTIO          END-->
-    <!-- ======= Contact Me Section ======= -->
-   <section id="contact" class="contact">
-     <div class="container">
-
-        <div class="section-title">
-          <span>Contact Me</span>
-          <h2>Contact Me</h2>
-          <p>Feel free to reach out for collaboration or inquiries.</p>
-        </div>
-
-        <div class="row">
-
-          <div class="col-lg-6">
-
-            <div class="row">
-    
-              <div class="col-md-12">
-                <div class="info-box">
-                  <i class="bx bx-share-alt"></i>
-                  <h3>Social Profiles</h3>
-                  <div class="social-links">
-                   <!-- <a href="#" class="twitter"><i class="bi bi-twitter"></i></a>
-                    <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
-                    <a href="#" class="instagram"><i class="bi bi-instagram"></i></a> -->
-                    <a href="https://github.com/Mirza-Samad-Ahmed-Baig" class="github"><i class="bi bi-github"></i></a>
-                    <a href="https://www.linkedin.com/in/mirza-samad-0a0973232/" class="linkedin"><i class="bi bi-linkedin"></i></a>
-                  </div>
-                </div>
-              </div>
-              
-            </div>
-          </tr>
-          </div>
-
-          <div class="col-lg-6">
-            <div class="col-md-12">
-              <div class="info-box mt-4">
-                <i class="bx bx-envelope"></i>
-                <h3>Email Me</h3>
-                <p>MirzaSamadContact@gmail.com</p>
-              </div>
-            </div>
-        
-          </div>
-          
-
-        </div>
-
-      </div>
-    </section> 
-    <!-- end -->
-  
-
-  </main><!-- End #main -->
-
-  <!-- ======= Footer ======= -->
-  <footer id="footer">
-    <div class="container">
-      <h3>Mirza Samad Ahmed Baig</h3>
-      <p>AI Engineer</p>
-      <p>Last updated 14 September 2024</p>
-      <div class="social-links">
-       <!-- <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
-        <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
-        <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>  -->
-        <a href="https://github.com/Mirza-Samad-Ahmed-Baig" class="github"><i class="bx bxl-github"></i></a>
-        <a href="https://www.linkedin.com/in/mirza-samad-0a0973232/" class="linkedin"><i class="bx bxl-linkedin"></i></a>
-      </div>
-      <div class="copyright">
-        &copy; Copyright <strong><span>Mirza Samad Ahmed Baig</span></strong>. All Rights Reserved
-      </div>
-      <div class="credits">
-       
-
-      </div>
+<section class="projects" id="projects" data-shape="screen" data-tone="mint">
+  <h2>Pick a line. I’ll put you through.</h2>
+  <div class="board">
+    <ol id="lines" aria-label="Projects"></ol>
+    <div>
+      <div class="stage wide"><button type="button" id="screen"></button></div>
+      <p id="pline" aria-live="polite"></p>
     </div>
-  </footer><!-- End Footer -->
+  </div>
+</section>
 
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+<div id="work">
+<section class="chapter" id="voice" data-shape="handset" data-tone="sky">
+  <div class="stage"></div>
+  <div class="text">
+    <h2>Fill in the form and your phone rings.</h2>
+    <p>I built a voice agent that phones every new enquiry, explains the product and solves support problems. It speaks Arabic, Bengali, English and Urdu.</p>
+    <p>I fine-tuned the speech models for Arabic accents and tuned them to run in real time on the company’s own server.</p>
+    <p class="small">Before that: voice agents that replaced receptionists at banks in Pakistan, and a booking agent for dental clinics.</p>
+  </div>
+</section>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
+<section class="chapter flip gate" id="gate" data-shape="tick" data-tone="rose">
+  <div class="stage"></div>
+  <div class="text">
+    <h2>Now you are the human in the loop.</h2>
+    <p>An agent that can phone people needs limits. Three requests are waiting for you. Decide, then see the rule I gave the real one.</p>
+    <div class="request" id="request" aria-live="polite">
+      <p class="q" id="req-q"></p>
+      <div class="row" id="req-btns"><button data-a="yes">Let it call</button><button data-a="no" class="line-btn">Stop it</button></div>
+      <div id="req-a" hidden><p class="rule" id="req-rule"></p><button id="req-next">Next request</button></div>
+    </div>
+  </div>
+</section>
 
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
+<section class="chapter" id="agents" data-shape="agents" data-tone="mint">
+  <div class="stage"></div>
+  <div class="text">
+    <h2>Fifteen colleagues who never leave without permission.</h2>
+    <p>I built an AI workforce inside a CRM: three leads and twelve specialists for marketing, sales and customer care. Each has a role, a voice, memory and tools.</p>
+    <p>You can talk to them in a meeting and watch their screens. Every message, call or change waits for a person to say yes.</p>
+    <p><a class="solid" href="#project-workforce" data-project="workforce">Watch the demo</a></p>
+  </div>
+</section>
 
+<section class="chapter flip" id="retrieval" data-shape="search" data-tone="sun">
+  <div class="stage"></div>
+  <div class="text">
+    <h2>200 companies. One place to ask.</h2>
+    <p>In Dubai I worked in the team that built search and question answering over more than 200 companies listed in the Gulf.</p>
+    <dl class="nums">
+      <div><dt>questions a day</dt><dd>10,000+</dd></div>
+      <div><dt>lower inference cost</dt><dd>45%</dd></div>
+      <div><dt>NDCG@5 on article ranking</dt><dd>0.88</dd></div>
+    </dl>
+  </div>
+</section>
 
+<section class="chapter" id="factory" data-shape="branches" data-tone="sky">
+  <div class="stage"></div>
+  <div class="text">
+    <h2>It writes the code. A person still says yes.</h2>
+    <p>I built an AI software factory: agents plan, code, test and open pull requests from a plain request. Six developers use it, each with their own team of agents.</p>
+    <p>Generated code can look perfect and still be wrong. So a person approves every release, and I still read it down to the single function.</p>
+    <p><a class="solid" href="#project-factory" data-project="factory">Watch it work</a></p>
+  </div>
+</section>
 
-  <script>
-    // Replace 'your-username' with your GitHub username
-    const githubUsername = 'Mirza-Samad-Ahmed-Baig';
-  
-    // Fetch GitHub repositories using GitHub API
-    fetch(`https://api.github.com/users/${githubUsername}/repos`)
-      .then(response => response.json())
-      .then(repos => {
-        const reposList = document.getElementById('github-repos-list');
-        repos.forEach(repo => {
-          const listItem = document.createElement('li');
-          listItem.innerHTML = `<a href="${repo.html_url}" target="_blank">${repo.name}</a>`;
-          reposList.appendChild(listItem);
-        });
-      })
-      .catch(error => console.error('Error fetching GitHub repositories:', error));
-  </script>
-  
+<section class="chapter flip" id="mcp" data-shape="plug" data-tone="rose">
+  <div class="stage"></div>
+  <div class="text">
+    <h2>A hotel you can talk to from ChatGPT.</h2>
+    <p>I built an MCP server that connects a hotel management system to ChatGPT and Claude. People sign in securely and see only their own hotel.</p>
+    <p>I built others for SQL Server, MySQL, Oracle and Metabase, with personal data masked before a model sees it.</p>
+    <p><a class="solid" href="#project-hotel" data-project="hotel">Watch the demo</a></p>
+  </div>
+</section>
+
+<section class="chapter" id="research" data-shape="book" data-tone="mint">
+  <div class="stage"></div>
+  <div class="text">
+    <h2>I also check other people’s homework.</h2>
+    <p>I have written 12 research works, five of them in peer-reviewed Q1 journals, and completed 153 peer reviews for journals such as Neural Networks and Expert Systems with Applications.</p>
+    <ul class="papers">
+      <li><a href="https://arxiv.org/abs/2412.20059" target="_blank" rel="noopener">A wearable vision assistant for visually impaired people</a></li>
+      <li><a href="https://arxiv.org/abs/2409.14794" target="_blank" rel="noopener">Detecting depression with fine-tuned language models</a></li>
+      <li><a href="https://arxiv.org/abs/2504.12088" target="_blank" rel="noopener">AttentionDrop, a regularization method for transformers</a></li>
+      <li><a href="https://orcid.org/0009-0002-1229-0482" target="_blank" rel="noopener">Everything else, on ORCID</a></li>
+    </ul>
+  </div>
+</section>
+</div>
+
+<section class="facts" id="facts" data-shape="rest" data-tone="paper">
+  <div class="stage wide short"></div>
+  <div class="facts-head">
+    <h2>Just the facts</h2>
+    <div class="row"><button id="print">Print or save as PDF</button><a class="line-btn" href="https://drive.google.com/file/d/1oDLeHyurm96SnrxubKQL-Dl40ITrorGP/view" target="_blank" rel="noopener">Project portfolio, PDF</a></div>
+  </div>
+  <p class="print-only">Mirza Samad Ahmed Baig, AI Engineer. mirza.samad.ai@gmail.com, mirza-samad.vercel.app, github.com/Mirza-Samad-Ahmed-Baig</p>
+  <h3>Work</h3>
+  <ol class="jobs">
+    <li><div><strong>Artificial Intelligence Engineer</strong><span>Fandaqah (Dyafa Group), Al Khobar</span><span>Oct 2025 to now</span></div><p>Sole AI engineer for a hospitality technology group: voice agents, multi-agent systems, MCP servers, a multi-provider LLM gateway and call translation for 100+ languages on ordinary CPUs.</p></li>
+    <li><div><strong>AI and Machine Learning Engineer</strong><span>Danat FZ LLC (Argaam), Dubai</span><span>Aug 2023 to Sep 2025</span></div><p>Worked in the team that built RAG over 200+ Gulf-listed companies. Fine-tuned financial models to 92% domain accuracy and made inference three times faster on A100 GPUs.</p></li>
+    <li><div><strong>Machine Learning Engineer</strong><span>IntellectSols, Karachi</span><span>Jun 2021 to Jul 2023</span></div><p>Computer vision for factories and shops: 95%+ defect detection on edge devices, document reading, and face recognition for access control.</p></li>
+  </ol>
+  <h3>Tools</h3>
+  <dl class="tools">
+    <div><dt>Languages</dt><dd>Python, TypeScript, JavaScript, Node.js, C#, SQL, FastAPI, React</dd></div>
+    <div><dt>Agents and RAG</dt><dd>LangGraph, LangChain, LlamaIndex, CrewAI, AutoGen, MCP, Pinecone, Qdrant, pgvector, Weaviate, Neo4j</dd></div>
+    <div><dt>Models</dt><dd>PyTorch, TensorFlow, Hugging Face, QLoRA, RLHF/DPO, vLLM, Ollama, TensorRT, quantization</dd></div>
+    <div><dt>Quality</dt><dd>Ragas, DeepEval, Langfuse, MLflow, NeMo Guardrails, PII masking</dd></div>
+    <div><dt>Cloud</dt><dd>AWS SageMaker, EC2, Lambda; Azure AI Foundry, Azure OpenAI; Docker, Kubernetes, CI/CD</dd></div>
+  </dl>
+  <h3>Open source</h3>
+  <p>21 merged pull requests in public AI and developer tools, including OpenAI gpt-oss, Tencent WeKnora, Apify Crawlee and ByteDance DeerFlow. One removed a code-execution risk from MindsDB.</p>
+  <h3>Education and languages</h3>
+  <p>BSc in Artificial Intelligence, Hamdard University, Karachi. English C2, Urdu native, German A2, Arabic A1.</p>
+</section>
+
+<section class="end" id="contact" data-shape="wave" data-tone="sun">
+  <div class="who"><img src="/MirzaSamad/mirza.webp" width="730" height="760" loading="lazy" alt="Mirza Samad Ahmed Baig in a blue jacket, smiling"></div>
+  <div class="text">
+    <h2>Your turn to call.</h2>
+    <p>Tell me what is slow, manual or stuck. I’ll tell you whether AI is the right fix.</p>
+    <p class="row"><a class="solid" href="mailto:mirza.samad.ai@gmail.com">mirza.samad.ai@gmail.com</a></p>
+    <p class="row links"><a href="https://www.linkedin.com/in/mirza-samad-0a0973232/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Mirza-Samad-Ahmed-Baig" target="_blank" rel="noopener">GitHub</a><a href="https://orcid.org/0009-0002-1229-0482" target="_blank" rel="noopener">ORCID</a></p>
+  </div>
+  <div class="stage wide short"></div>
+</section>
+</main>
+<dialog id="detail" aria-labelledby="dtitle">
+  <div class="dbar"><button type="button" id="dnext" class="line-btn"></button><button type="button" id="dclose">Close</button></div>
+  <div id="dbody"></div>
+</dialog>
 </body>
-
 </html>
